@@ -1,0 +1,39 @@
+<svg width="560" height="190" viewBox="0 0 560 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="560" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050708"/>
+      <stop offset="100%" stop-color="#091512"/>
+    </linearGradient>
+    <radialGradient id="cardGlow" cx="85%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="560" height="190" rx="12" fill="url(#cardBg)"/>
+  <rect width="560" height="190" rx="12" fill="url(#cardGlow)"/>
+  <rect x="1" y="1" width="558" height="188" rx="11" stroke="#10B981" stroke-opacity="0.28" stroke-width="1"/>
+
+  <g stroke="#10B981" stroke-width="1.5" stroke-opacity="0.55" fill="none">
+      <path d="M400 38 C430 38, 440 94, 470 94 C500 94, 510 38, 540 38"/>
+      <path d="M400 94 C430 94, 440 38, 470 38 C500 38, 510 94, 540 94"/>
+      <line x1="418" y1="46" x2="418" y2="86" stroke-opacity="0.35"/>
+      <line x1="452" y1="50" x2="452" y2="82" stroke-opacity="0.35"/>
+      <line x1="488" y1="50" x2="488" y2="82" stroke-opacity="0.35"/>
+      <line x1="522" y1="46" x2="522" y2="86" stroke-opacity="0.35"/>
+    </g>
+
+  <!-- Top Meta Row -->
+  <text x="24" y="34" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" letter-spacing="2.5" font-weight="700">FLAGSHIP 04 // COMPUTATIONAL GENOMICS</text>
+
+  <!-- Title -->
+  <text x="24" y="72" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="800" letter-spacing="0.4">GenomeScope</text>
+
+  <!-- Status Pill -->
+  <rect x="24" y="90" width="248" height="24" rx="5" fill="#061B15" stroke="#FBBF24" stroke-opacity="0.55"/>
+  <circle cx="38" cy="102" r="3.5" fill="#FBBF24"/>
+  <text x="50" y="106" fill="#FBBF24" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" letter-spacing="1" font-weight="600">ARCHITECTURE CONCEPT — BLUEPRINT</text>
+
+  <!-- Stack Footer -->
+  <line x1="24" y1="138" x2="536" y2="138" stroke="#10B981" stroke-opacity="0.16"/>
+  <text x="24" y="164" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">Python • Pandas • Sequence QC • Differential Expression</text>
+</svg>

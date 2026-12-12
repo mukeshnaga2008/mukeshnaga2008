@@ -1,0 +1,43 @@
+name: Update Profile Telemetry
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/update-telemetry.mjs"
+      - ".github/workflows/update-telemetry.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate verified GitHub telemetry SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ACTOR: mukeshnaga2008
+        run: node .github/scripts/update-telemetry.mjs
+
+      - name: Commit updated telemetry snapshot if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/svg/github-telemetry.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(telemetry): refresh verified GitHub metrics snapshot"
+            git push
+          fi

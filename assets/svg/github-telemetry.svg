@@ -1,0 +1,71 @@
+<svg width="1200" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="telBg" x1="0" y1="0" x2="1200" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050708"/>
+      <stop offset="50%" stop-color="#07120F"/>
+      <stop offset="100%" stop-color="#050708"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="636" y="92" width="500" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="230" rx="12" fill="url(#telBg)"/>
+  <rect x="1" y="1" width="1198" height="228" rx="11" stroke="#10B981" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Left Panel: Verified Account Telemetry -->
+  <text x="36" y="38" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" letter-spacing="3" font-weight="700">VERIFIED GITHUB TELEMETRY // @mukeshnaga2008</text>
+  <line x1="36" y1="52" x2="564" y2="52" stroke="#10B981" stroke-opacity="0.18"/>
+
+  <!-- Metric Boxes -->
+  <rect x="36" y="72" width="164" height="62" rx="8" fill="#061813" stroke="#10B981" stroke-opacity="0.25"/>
+  <text x="52" y="96" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">PUBLIC REPOS</text>
+  <text x="52" y="122" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800">18</text>
+
+  <rect x="216" y="72" width="164" height="62" rx="8" fill="#061813" stroke="#10B981" stroke-opacity="0.25"/>
+  <text x="232" y="96" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">ACTIVE CODEBASES</text>
+  <text x="232" y="122" fill="#34D399" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800">14</text>
+
+  <rect x="396" y="72" width="168" height="62" rx="8" fill="#061813" stroke="#10B981" stroke-opacity="0.25"/>
+  <text x="412" y="96" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">STARS / FORKS</text>
+  <text x="412" y="122" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800">0 / 0</text>
+
+  <text x="36" y="172" fill="#94A3B8" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12">Account Active Since: <tspan fill="#E2E8F0" font-weight="600">2026-02-28</tspan></text>
+  <text x="36" y="196" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">Snapshot synced directly from GitHub REST API (2026-12-12)</text>
+
+  <!-- Center Divider -->
+  <line x1="600" y1="28" x2="600" y2="202" stroke="#10B981" stroke-opacity="0.2"/>
+
+  <!-- Right Panel: Language Distribution by Byte Volume -->
+  <text x="636" y="38" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" letter-spacing="3" font-weight="700">LANGUAGE DISTRIBUTION (VERIFIED BYTE VOLUME)</text>
+  <line x1="636" y1="52" x2="1164" y2="52" stroke="#10B981" stroke-opacity="0.18"/>
+
+  <rect x="636" y="92" width="500" height="10" rx="5" fill="#0F172A"/>
+  <g clip-path="url(#barClip)">
+    <rect x="636" y="92" width="434" height="10" fill="#10B981"/>
+    <rect x="1070" y="92" width="32" height="10" fill="#34D399"/>
+    <rect x="1102" y="92" width="19" height="10" fill="#14B8A6"/>
+    <rect x="1121" y="92" width="6" height="10" fill="#6EE7B7"/>
+    <rect x="1127" y="92" width="6" height="10" fill="#059669"/>
+    <rect x="1133" y="92" width="4" height="10" fill="#94A3B8"/>
+  </g>
+
+  <circle cx="641" cy="128" r="4" fill="#10B981"/>
+    <text x="652" y="132" fill="#E2E8F0" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
+    <text x="831" y="132" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">86.9%</text>
+    <circle cx="901" cy="128" r="4" fill="#34D399"/>
+    <text x="912" y="132" fill="#E2E8F0" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
+    <text x="1091" y="132" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">6.3%</text>
+    <circle cx="641" cy="156" r="4" fill="#14B8A6"/>
+    <text x="652" y="160" fill="#E2E8F0" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">HTML</text>
+    <text x="831" y="160" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">3.8%</text>
+    <circle cx="901" cy="156" r="4" fill="#6EE7B7"/>
+    <text x="912" y="160" fill="#E2E8F0" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">CSS</text>
+    <text x="1091" y="160" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">1.2%</text>
+    <circle cx="641" cy="184" r="4" fill="#059669"/>
+    <text x="652" y="188" fill="#E2E8F0" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">PLpgSQL</text>
+    <text x="831" y="188" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">1.1%</text>
+    <circle cx="901" cy="184" r="4" fill="#94A3B8"/>
+    <text x="912" y="188" fill="#E2E8F0" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600">Python</text>
+    <text x="1091" y="188" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">0.7%</text>
+</svg>
