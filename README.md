@@ -15,7 +15,9 @@
 <p>
   <a href="https://www.linkedin.com/in/mukesh-m-a7a586384/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-061813?style=for-the-badge&logo=linkedin&logoColor=34D399&labelColor=050708" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://replit.com/@Mukesh-Cinematic-Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-INTERACTIVE-061813?style=for-the-badge&logo=replit&logoColor=34D399&labelColor=050708" alt="Portfolio" /></a>
+  <a href="https://replit.com/@mukeshmbt25/Mukesh-Cinematic-Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-INTERACTIVE-061813?style=for-the-badge&logo=replit&logoColor=34D399&labelColor=050708" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="mailto:mukeshnaga2008@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-061813?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=050708" alt="Email" /></a>
   &nbsp;
   <a href="https://github.com/mukeshnaga2008?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-18_PUBLIC-061813?style=for-the-badge&logo=github&logoColor=34D399&labelColor=050708" alt="Repositories" /></a>
 </p>
@@ -51,7 +53,8 @@
 | **Identity** | **Mukesh M** (`@mukeshnaga2008`) — B.Tech Biotechnology, Bannari Amman Institute of Technology (2025–2029), **CGPA: 8.74** |
 | **Positioning Split** | **70% Artificial Intelligence & Software Engineering** &times; **30% Biotechnology & Computational Life Sciences** |
 | **Career Pathways** | **Pathway 1:** Software Engineering, AI/ML & Data Science Roles &nbsp;|&nbsp; **Pathway 2:** Bioinformatics, Computational Biology & AI Drug Discovery Research |
-| **Leadership** | Leader, *Bioinformatics & Data Analytics Community (BIT)* &bull; Type B Group Captain, *Portal Group B#047* &bull; Team Lead, *VITALSYNC* |
+| **Leadership** | Leader, *Bioinformatics & Data Analytics Community (BIT)* (organized BIONODE ’26: **120 participants, 46 teams**) &bull; **Dean-Approved Course Designer** (*AI, ML & Data Science for Biotechnology*) &bull; C & Linux Community Leader &bull; UI/UX Leader &bull; Type-B Group Captain (`B#047`) &bull; Team Lead, *VITALSYNC* |
+| **Experience** | **Data Analytics Intern — Thiranex** (May–June 2026) — Sales & Revenue Analytics Dashboard deployed via GitHub Pages |
 | **Working Systems** | Deployed healthcare platform ([`CARETRACE`](https://caretrace-flax.vercel.app)), transcriptomic discovery ([`fermentguard`](https://github.com/mukeshnaga2008/fermentguard)), offline clinical PWA ([`nadiguard`](https://github.com/mukeshnaga2008/nadiguard)), 3D biorefinery twin ([`shell2clear`](https://github.com/mukeshnaga2008/shell2clear)), and personal AI health twin ([`BioMirror-AI`](https://github.com/mukeshnaga2008/BioMirror-AI)) |
 
 <div align="center">
@@ -122,6 +125,7 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
       <ul>
         <li><strong>Reproducible Audit Scripts:</strong> <code>fermentguard/scripts/fermentguard_prioritization.py</code>, <code>fermentguard_fermentation_stats.py</code>, <code>nadiguard/src/ml/ml-test-runner.ts</code>, <code>stressmatch-bio-2.0/scripts/test-runner.js</code>.</li>
         <li><strong>Scientific References:</strong> NCBI GEO (<code>GSE44863</code>), Gay-Lussac stoichiometry, Maas-Hoffman salinity response equations, WHO/FIGO PPH guidelines, CARD ARO.</li>
+        <li><strong>Wet-Lab Biotechnology Experience:</strong> DNA Extraction, PCR, Gel Electrophoresis, Microbial Culture, Aseptic Technique, Microscopy, Enzyme Assays, Protein Work &amp; Wastewater Analysis.</li>
         <li><strong>Explicit Limitations:</strong> All clinical and biological platforms are prototypes or research decision-support tools requiring wet-lab assays (HPLC / pot trials) or formal clinical validation before deployment.</li>
         <li><strong>Publications:</strong> Zero peer-reviewed publications claimed at this stage.</li>
       </ul>
@@ -292,22 +296,21 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Academic &amp; Leadership Record</h3>
+      <h3>Academic, Internship &amp; Leadership Record</h3>
       <ul>
-        <li><strong>B.Tech Biotechnology</strong> — Bannari Amman Institute of Technology (2025–2029) &bull; <strong>CGPA: 8.74</strong></li>
-        <li><strong>Leader</strong> — Bioinformatics &amp; Data Analytics Community, BIT</li>
-        <li><strong>Type B Group Captain</strong> — Portal Group <code>B#047</code></li>
-        <li><strong>Team Lead</strong> — <code>VITALSYNC</code> (FermentGuard, StressMatch Bio 2.0, HealthMesh)</li>
+        <li><strong>B.Tech Biotechnology</strong> — Bannari Amman Institute of Technology (2025–2029) &bull; <strong>CGPA: 8.74 / 10</strong></li>
+        <li><strong>Data Analytics Intern</strong> — Thiranex (May–June 2026)</li>
+        <li><strong>Dean-Approved Academic Initiative</strong> — Designed 6-level <em>AI, ML &amp; Data Science for Biotechnology</em> PS Portal course</li>
+        <li><strong>Leader</strong> — Bioinformatics &amp; Data Analytics Community (BIT) &bull; Organized <strong>BIONODE ’26</strong> (120 participants, 46 teams)</li>
+        <li><strong>Additional Roles</strong> — C Programming &amp; Linux Community Leader &bull; UI/UX Leader &bull; Type-B Group Captain (<code>B#047</code>) &bull; Team Lead, <code>VITALSYNC</code></li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>Verified Certifications</h3>
+      <h3>Verified Certifications &amp; Competitive Milestones</h3>
       <ul>
-        <li><strong>Cisco Networking Academy</strong> — Python Essentials</li>
-        <li><strong>Cisco Networking Academy</strong> — Introduction to Data Science</li>
-        <li><strong>Cisco Networking Academy</strong> — Introduction to Modern AI</li>
-        <li><strong>IBM SkillsBuild</strong> — AI Fundamentals</li>
-        <li>Verified technical &amp; biotechnology hackathon and symposium credentials</li>
+        <li><strong>Cisco</strong> — Python Essentials &bull; Intro to Data Science &bull; Intro to Modern AI</li>
+        <li><strong>IBM</strong> — SkillsBuild AI Fundamentals &bull; IBM z Day 2025 (IBM Z, AI &amp; Data, Modernization, Security)</li>
+        <li><strong>Hackathons</strong> — MSME Idea Hackathon 6.0 (R1 &amp; R2 Qualified: <em>AEGIS AI</em>) &bull; Smart India Hackathon 2026 (R1 Qualified: <em>VitalSync Sentinel</em>) &bull; HACKSPRINT 2026 (R1 Qualified, R2 Ongoing) &bull; Rush Hour 2026 Grand Finale &bull; BIOTHON’26 &amp; VIT IntelliTrace Finals Qualified &bull; KPR HackACE R1 &bull; HackSpark NIITM</li>
       </ul>
     </td>
   </tr>
@@ -346,9 +349,11 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 
 | Channel | Link | Focus |
 |---|---|---|
+| **Email** | [mukeshnaga2008@gmail.com](mailto:mukeshnaga2008@gmail.com) | Direct Recruiter &amp; Research Inquiries |
 | **LinkedIn** | [linkedin.com/in/mukesh-m-a7a586384](https://www.linkedin.com/in/mukesh-m-a7a586384/) | Software/AI Placements &amp; Biotech Research Collaborations |
 | **GitHub** | [github.com/mukeshnaga2008](https://github.com/mukeshnaga2008) | 18 Public Repositories &amp; Open Source Work |
-| **Interactive Portfolio** | [replit.com/@Mukesh-Cinematic-Portfolio](https://replit.com/@Mukesh-Cinematic-Portfolio) | Visual &amp; Interactive Portfolio Showcase |
+| **Interactive Portfolio** | [replit.com/@mukeshmbt25/Mukesh-Cinematic-Portfolio](https://replit.com/@mukeshmbt25/Mukesh-Cinematic-Portfolio) | Visual &amp; Interactive Portfolio Showcase |
+| **Competitive Coding** | [LeetCode](https://leetcode.com/u/0KxZ7tHOP9) &bull; [HackerEarth](https://hackerearth.com/@mukeshnaga2008) &bull; [CodeChef](https://codechef.com/users/huge_clam_30) | Algorithmic &amp; Problem-Solving Profiles |
 
 <div align="center">
 <br />
