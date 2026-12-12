@@ -15,7 +15,7 @@
 <p>
   <a href="https://www.linkedin.com/in/mukesh-m-a7a586384/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-061813?style=for-the-badge&logo=linkedin&logoColor=34D399&labelColor=050708" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://replit.com/@mukeshmbt25/Mukesh-Cinematic-Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-INTERACTIVE-061813?style=for-the-badge&logo=replit&logoColor=34D399&labelColor=050708" alt="Portfolio" /></a>
+  <a href="https://mukesh-obsidian-sovereign.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE_WEB-061813?style=for-the-badge&logo=vercel&logoColor=34D399&labelColor=050708" alt="Portfolio" /></a>
   &nbsp;
   <a href="mailto:mukeshnaga2008@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-061813?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=050708" alt="Email" /></a>
   &nbsp;
@@ -352,7 +352,7 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 | **Email** | [mukeshnaga2008@gmail.com](mailto:mukeshnaga2008@gmail.com) | Direct Recruiter &amp; Research Inquiries |
 | **LinkedIn** | [linkedin.com/in/mukesh-m-a7a586384](https://www.linkedin.com/in/mukesh-m-a7a586384/) | Software/AI Placements &amp; Biotech Research Collaborations |
 | **GitHub** | [github.com/mukeshnaga2008](https://github.com/mukeshnaga2008) | 19 Public Repositories &amp; Open Source Work |
-| **Interactive Portfolio** | [replit.com/@mukeshmbt25/Mukesh-Cinematic-Portfolio](https://replit.com/@mukeshmbt25/Mukesh-Cinematic-Portfolio) | Visual &amp; Interactive Portfolio Showcase |
+| **Interactive Portfolio** | [mukesh-obsidian-sovereign.vercel.app](https://mukesh-obsidian-sovereign.vercel.app) | Visual &amp; Interactive Portfolio Showcase |
 | **Competitive Coding** | [LeetCode](https://leetcode.com/u/0KxZ7tHOP9) &bull; [HackerEarth](https://hackerearth.com/@mukeshnaga2008) &bull; [CodeChef](https://codechef.com/users/huge_clam_30) | Algorithmic &amp; Problem-Solving Profiles |
 
 <div align="center">
