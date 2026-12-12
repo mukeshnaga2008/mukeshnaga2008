@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/mukeshnaga2008">
-  <img src="assets/banners/hero-banner.png" alt="MUKESH M — ENGINEERING THE INTELLIGENCE OF TOMORROW." width="100%" />
+  <img src="assets/banners/ascension-trailer.gif" alt="MUKESH M — PROJECT ASCENSION ∞ — ENGINEERING THE INTELLIGENCE OF TOMORROW." width="100%" />
 </a>
 
 <br />
