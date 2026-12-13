@@ -1,10 +1,12 @@
 <div align="center">
 
-<a href="https://github.com/mukeshnaga2008">
+<a href="https://mukesh-obsidian-sovereign.vercel.app">
   <img src="assets/banners/ascension-trailer.gif" alt="MUKESH M — PROJECT ASCENSION ∞ — ENGINEERING THE INTELLIGENCE OF TOMORROW." width="100%" />
 </a>
 
 <br />
+<sub><a href="https://mukesh-obsidian-sovereign.vercel.app"><strong>&#9654; LAUNCH FULLSCREEN 3D IMAX EXPERIENCE WITH ORCHESTRAL SCORE</strong></a></sub>
+<br /><br />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1400&color=34D399&center=true&vCenter=true&width=920&height=36&lines=AI+ENGINEERING+%7C+SOFTWARE+SYSTEMS+%7C+COMPUTATIONAL+BIOLOGY+%7C+BIOTECHNOLOGY;70%25+AI+%26+SOFTWARE+ENGINEERING+%E2%80%A2+30%25+COMPUTATIONAL+LIFE+SCIENCES;B.Tech+Biotechnology+%40+BIT+(2025%E2%80%932029)+%E2%80%A2+CGPA+8.74;FROM+CODE+TO+COMPLEX+BIOLOGICAL+SYSTEMS+%E2%80%94+BUILDING+TECHNOLOGY+THAT+MATTERS" alt="AI Engineering | Software Systems | Computational Biology | Biotechnology" />
@@ -357,5 +359,6 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 
 <div align="center">
 <br />
-<sub><code>MUKESH M // ENGINEERING THE INTELLIGENCE OF TOMORROW.</code></sub>
+<sub><code>ASCENSION PICTURES // DIRECTED &amp; ENGINEERED BY MUKESH M</code></sub><br />
+<sub><code>AI × SOFTWARE × BIOTECHNOLOGY — ENGINEERING THE INTELLIGENCE OF TOMORROW.</code></sub>
 </div>
