@@ -1,0 +1,71 @@
+<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ecoBg" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050708"/>
+      <stop offset="50%" stop-color="#07130F"/>
+      <stop offset="100%" stop-color="#050708"/>
+    </linearGradient>
+    <radialGradient id="ecoCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#06B6D4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050708" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="310" rx="14" fill="url(#ecoBg)"/>
+  <rect x="1" y="1" width="1198" height="308" rx="13" stroke="#10B981" stroke-opacity="0.3" stroke-width="1"/>
+  <ellipse cx="600" cy="155" rx="460" ry="135" fill="url(#ecoCore)"/>
+
+  <!-- Header Tag -->
+  <text x="600" y="30" text-anchor="middle" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" letter-spacing="3.5" font-weight="700">DUAL-TRACK INTELLIGENCE ARCHITECTURE // LIVE CONSTELLATION</text>
+
+  <!-- Orbit Rings -->
+  <ellipse cx="600" cy="164" rx="220" ry="96" stroke="#10B981" stroke-opacity="0.2" stroke-dasharray="4 4"/>
+  <ellipse cx="600" cy="164" rx="390" ry="116" stroke="#22D3EE" stroke-opacity="0.14"/>
+
+  <!-- Connection Paths -->
+  <path id="pLeftTop" d="M600 164 Q420 96 225 96" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.4"/>
+  <path id="pLeftBot" d="M600 164 Q420 232 225 232" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.4"/>
+  <path id="pRightTop" d="M600 164 Q780 96 975 96" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.4"/>
+  <path id="pRightBot" d="M600 164 Q780 232 975 232" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.4"/>
+
+  <!-- Flowing Energy Pulses -->
+  <circle r="3.5" fill="#34D399">
+    <animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#pLeftTop"/></animateMotion>
+  </circle>
+  <circle r="3.5" fill="#34D399">
+    <animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#pLeftBot"/></animateMotion>
+  </circle>
+  <circle r="3.5" fill="#67E8F9">
+    <animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#pRightTop"/></animateMotion>
+  </circle>
+  <circle r="3.5" fill="#67E8F9">
+    <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#pRightBot"/></animateMotion>
+  </circle>
+
+  <!-- Center Node: MUKESH M -->
+  <rect x="485" y="124" width="230" height="80" rx="14" fill="#061914" stroke="#34D399" stroke-width="1.6"/>
+  <text x="600" y="150" text-anchor="middle" fill="#67E8F9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" letter-spacing="2" font-weight="700">70% AI × 30% BIO</text>
+  <text x="600" y="176" text-anchor="middle" fill="#FFFFFF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="2">MUKESH M</text>
+  <text x="600" y="194" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10">BIT (2025–2029) • CGPA 8.74</text>
+
+  <!-- Left Top: AI & Software -->
+  <rect x="42" y="64" width="250" height="64" rx="10" fill="#061813" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="60" y="88" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">DIVISION A // 70%</text>
+  <text x="60" y="110" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700">AI &amp; Software Engineering</text>
+
+  <!-- Left Bottom: Verified Systems -->
+  <rect x="42" y="200" width="250" height="64" rx="10" fill="#061813" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="60" y="224" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">VERIFIED CODEBASES</text>
+  <text x="60" y="246" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">CARETRACE • NadiGuard • BIONODE</text>
+
+  <!-- Right Top: Computational Biotech -->
+  <rect x="908" y="64" width="250" height="64" rx="10" fill="#06161C" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <text x="926" y="88" fill="#67E8F9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">DIVISION B // 30%</text>
+  <text x="926" y="110" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700">Computational Life Sciences</text>
+
+  <!-- Right Bottom: Flagship Lab -->
+  <rect x="908" y="200" width="250" height="64" rx="10" fill="#06161C" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <text x="926" y="224" fill="#67E8F9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">INNOVATION LAB 01–06</text>
+  <text x="926" y="246" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="700">AMR-Xplain • BioMirror • MoleculeMind</text>
+</svg>

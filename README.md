@@ -61,6 +61,12 @@
 | **Experience** | **Data Analytics Intern — Thiranex** (May–June 2026) — Sales & Revenue Analytics Dashboard deployed via GitHub Pages |
 | **Working Systems** | Deployed healthcare platform ([`CARETRACE`](https://caretrace-flax.vercel.app)), transcriptomic discovery ([`fermentguard`](https://github.com/mukeshnaga2008/fermentguard)), offline clinical PWA ([`nadiguard`](https://github.com/mukeshnaga2008/nadiguard)), 3D biorefinery twin ([`shell2clear`](https://github.com/mukeshnaga2008/shell2clear)), and personal AI health twin ([`BioMirror-AI`](https://github.com/mukeshnaga2008/BioMirror-AI)) |
 
+<br />
+
+<div align="center">
+  <img src="assets/svg/ecosystem-orbit.svg" alt="Dual-Track Intelligence Constellation — MUKESH M" width="100%" />
+</div>
+
 <div align="center">
   <img src="assets/svg/divider-emerald.svg" alt="" width="100%" />
 </div>
