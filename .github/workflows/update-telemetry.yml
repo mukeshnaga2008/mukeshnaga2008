@@ -1,8 +1,8 @@
-name: Update Profile Telemetry
+name: Auto-Sync Profile Repositories & Visuals
 
 on:
   schedule:
-    - cron: "0 2 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 jobs:
-  telemetry:
+  autosync:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout profile repository
@@ -26,18 +26,18 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Generate verified GitHub telemetry SVG
+      - name: Sync GitHub repositories, counts, and SVG picture cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_ACTOR: mukeshnaga2008
         run: node .github/scripts/update-telemetry.mjs
 
-      - name: Commit updated telemetry snapshot if changed
+      - name: Commit updated profile metrics, README, and generated thumbnails
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/svg/github-telemetry.svg
+          git add README.md assets/svg/github-telemetry.svg assets/thumbnails/
           if ! git diff --cached --quiet; then
-            git commit -m "chore(telemetry): refresh verified GitHub metrics snapshot"
+            git commit -m "chore(autosync): refresh live repository counts, cards, and visuals"
             git push
           fi

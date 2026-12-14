@@ -13,11 +13,9 @@
   <rect width="1200" height="230" rx="12" fill="url(#telBg)"/>
   <rect x="1" y="1" width="1198" height="228" rx="11" stroke="#10B981" stroke-opacity="0.28" stroke-width="1"/>
 
-  <!-- Left Panel: Verified Account Telemetry -->
   <text x="36" y="38" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" letter-spacing="3" font-weight="700">VERIFIED GITHUB TELEMETRY // @mukeshnaga2008</text>
   <line x1="36" y1="52" x2="564" y2="52" stroke="#10B981" stroke-opacity="0.18"/>
 
-  <!-- Metric Boxes -->
   <rect x="36" y="72" width="164" height="62" rx="8" fill="#061813" stroke="#10B981" stroke-opacity="0.25"/>
   <text x="52" y="96" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">PUBLIC REPOS</text>
   <text x="52" y="122" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800">19</text>
@@ -33,10 +31,8 @@
   <text x="36" y="172" fill="#94A3B8" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12">Account Active Since: <tspan fill="#E2E8F0" font-weight="600">2026-02-28</tspan></text>
   <text x="36" y="196" fill="#64748B" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5">Snapshot synced directly from GitHub REST API (2026-12-13)</text>
 
-  <!-- Center Divider -->
   <line x1="600" y1="28" x2="600" y2="202" stroke="#10B981" stroke-opacity="0.2"/>
 
-  <!-- Right Panel: Language Distribution by Byte Volume -->
   <text x="636" y="38" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" letter-spacing="3" font-weight="700">LANGUAGE DISTRIBUTION (VERIFIED BYTE VOLUME)</text>
   <line x1="636" y1="52" x2="1164" y2="52" stroke="#10B981" stroke-opacity="0.18"/>
 

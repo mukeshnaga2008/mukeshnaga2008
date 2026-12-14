@@ -21,7 +21,9 @@
   &nbsp;
   <a href="mailto:mukeshnaga2008@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-061813?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=050708" alt="Email" /></a>
   &nbsp;
+<!-- AUTO-BADGE-REPOS:START -->
   <a href="https://github.com/mukeshnaga2008?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-19_PUBLIC-061813?style=for-the-badge&logo=github&logoColor=34D399&labelColor=050708" alt="Repositories" /></a>
+<!-- AUTO-BADGE-REPOS:END -->
 </p>
 
 <p>
@@ -214,6 +216,79 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 </table>
 </div>
 
+<details>
+<summary><strong>Latest Active Repositories (Auto-Synced Every 6h With Auto-Generated Visual Cards)</strong></summary>
+<br />
+
+<!-- AUTO-LATEST-REPOS:START -->
+<div align="center">
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/sales-revenue-analysis-dashboard">
+        <img src="assets/thumbnails/auto-sales-revenue-analysis-dashboard.svg" alt="sales-revenue-analysis-dashboard" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/sales-revenue-analysis-dashboard">sales-revenue-analysis-dashboard</a></strong> (<code>HTML</code>)<br />
+        Sales and revenue performance analytics interactive HTML dashboard
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/customer-segmentation-dashboard">
+        <img src="assets/thumbnails/auto-customer-segmentation-dashboard.svg" alt="customer-segmentation-dashboard" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/customer-segmentation-dashboard">customer-segmentation-dashboard</a></strong> (<code>HTML</code>)<br />
+        Customer segmentation and cohort analytics interactive HTML dashboard
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/Predictive-Analytics-Using-Historical-Data">
+        <img src="assets/thumbnails/auto-predictive-analytics-using-historical-data.svg" alt="Predictive-Analytics-Using-Historical-Data" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/Predictive-Analytics-Using-Historical-Data">Predictive-Analytics-Using-Historical-Data</a></strong> (<code>HTML</code>)<br />
+        Interactive historical trend forecasting and predictive analytics dashboard prototype
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/Data-Cleaning-Reporting-Automation">
+        <img src="assets/thumbnails/auto-data-cleaning-reporting-automation.svg" alt="Data-Cleaning-Reporting-Automation" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/Data-Cleaning-Reporting-Automation">Data-Cleaning-Reporting-Automation</a></strong> (<code>HTML</code>)<br />
+        Interactive HTML/JS data cleaning, validation, and automated reporting workflow demonstration
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/bionode26-countdown">
+        <img src="assets/thumbnails/auto-bionode26-countdown.svg" alt="bionode26-countdown" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/bionode26-countdown">bionode26-countdown</a></strong> (<code>CSS</code>)<br />
+        BIONODE '26 — National Level Hackathon Cinematic Countdown Timer
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/stressmatch-bio-2.0">
+        <img src="assets/thumbnails/auto-stressmatch-bio-2-0.svg" alt="stressmatch-bio-2.0" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/stressmatch-bio-2.0">stressmatch-bio-2.0</a></strong> (<code>TypeScript</code>)<br />
+        Soil-to-profit intelligence and microbial-resilience decision-support platform for stressed soils
+      </p>
+    </td>
+  </tr>
+</table>
+</div>
+<!-- AUTO-LATEST-REPOS:END -->
+
+</details>
+
 <div align="center">
   <img src="assets/svg/divider-emerald.svg" alt="" width="100%" />
 </div>
@@ -353,7 +428,9 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 |---|---|---|
 | **Email** | [mukeshnaga2008@gmail.com](mailto:mukeshnaga2008@gmail.com) | Direct Recruiter &amp; Research Inquiries |
 | **LinkedIn** | [linkedin.com/in/mukesh-m-a7a586384](https://www.linkedin.com/in/mukesh-m-a7a586384/) | Software/AI Placements &amp; Biotech Research Collaborations |
+<!-- AUTO-CONTACT-REPOS:START -->
 | **GitHub** | [github.com/mukeshnaga2008](https://github.com/mukeshnaga2008) | 19 Public Repositories &amp; Open Source Work |
+<!-- AUTO-CONTACT-REPOS:END -->
 | **Interactive Portfolio** | [mukesh-obsidian-sovereign.vercel.app](https://mukesh-obsidian-sovereign.vercel.app) | Visual &amp; Interactive Portfolio Showcase |
 | **Competitive Coding** | [LeetCode](https://leetcode.com/u/0KxZ7tHOP9) &bull; [HackerEarth](https://hackerearth.com/@mukeshnaga2008) &bull; [CodeChef](https://codechef.com/users/huge_clam_30) | Algorithmic &amp; Problem-Solving Profiles |
 
