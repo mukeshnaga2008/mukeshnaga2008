@@ -237,8 +237,20 @@ async function main() {
 
   // Auto-generate Obsidian x Emerald SVG picture cards for latest active repos (excluding profile/empty/duplicate repos)
   const exclude = new Set([USERNAME, "HealthMesh", "HEALTHMESH_HEALTHCARE_RESILIENCE", "queen-likshitha-birthday"]);
+  const coreLanguages = new Set(["TypeScript", "Python", "JavaScript", "C", "C++", "Rust", "Go", "Java", "Jupyter Notebook"]);
+  const scoreRepo = (r) => {
+    const lang = repoPrimaryLang.get(r.name) || r.language || "";
+    const isBrandNew = new Date(r.created_at || 0).getTime() >= Date.parse("2026-12-12T00:00:00Z");
+    const isCoreCode = coreLanguages.has(lang);
+    return (isBrandNew ? 2 : 0) + (isCoreCode ? 1 : 0);
+  };
   const latestRepos = nonForks
     .filter((r) => !exclude.has(r.name) && (repoPrimaryLang.has(r.name) || r.description))
+    .sort((a, b) => {
+      const tierDiff = scoreRepo(b) - scoreRepo(a);
+      if (tierDiff !== 0) return tierDiff;
+      return new Date(b.pushed_at || 0).getTime() - new Date(a.pushed_at || 0).getTime();
+    })
     .slice(0, 6);
 
   fs.mkdirSync(THUMB_DIR, { recursive: true });

@@ -87,6 +87,12 @@
 
 <br />
 
+<div align="center">
+  <img src="assets/svg/division-spectrum.svg" alt="Dual-Track Capability Spectrum — 70% Software and AI × 30% Biotechnology" width="100%" />
+</div>
+
+<br />
+
 ### Calibrated Skill Architecture (`Demonstrated` vs `Implemented` vs `Learning`)
 
 | Domain | Competency Tier | Verified Evidence & Scope |
@@ -148,6 +154,12 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 </div>
 
 ## Implemented Engineering Portfolio
+
+<div align="center">
+  <img src="assets/banners/verified-systems-banner.png" alt="Chapter III — Implemented Engineering Portfolio" width="100%" />
+</div>
+
+<br />
 
 > All repositories below contain **verified source code** on [`github.com/mukeshnaga2008`](https://github.com/mukeshnaga2008?tab=repositories).
 
@@ -222,7 +234,7 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 </table>
 </div>
 
-<details>
+<details open>
 <summary><strong>Latest Active Repositories (Auto-Synced Every 6h With Auto-Generated Visual Cards)</strong></summary>
 <br />
 
@@ -231,61 +243,61 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mukeshnaga2008/sales-revenue-analysis-dashboard">
-        <img src="assets/thumbnails/auto-sales-revenue-analysis-dashboard.svg" alt="sales-revenue-analysis-dashboard" width="100%" />
-      </a>
-      <p align="left">
-        <strong><a href="https://github.com/mukeshnaga2008/sales-revenue-analysis-dashboard">sales-revenue-analysis-dashboard</a></strong> (<code>HTML</code>)<br />
-        Sales and revenue performance analytics interactive HTML dashboard
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mukeshnaga2008/customer-segmentation-dashboard">
-        <img src="assets/thumbnails/auto-customer-segmentation-dashboard.svg" alt="customer-segmentation-dashboard" width="100%" />
-      </a>
-      <p align="left">
-        <strong><a href="https://github.com/mukeshnaga2008/customer-segmentation-dashboard">customer-segmentation-dashboard</a></strong> (<code>HTML</code>)<br />
-        Customer segmentation and cohort analytics interactive HTML dashboard
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mukeshnaga2008/Predictive-Analytics-Using-Historical-Data">
-        <img src="assets/thumbnails/auto-predictive-analytics-using-historical-data.svg" alt="Predictive-Analytics-Using-Historical-Data" width="100%" />
-      </a>
-      <p align="left">
-        <strong><a href="https://github.com/mukeshnaga2008/Predictive-Analytics-Using-Historical-Data">Predictive-Analytics-Using-Historical-Data</a></strong> (<code>HTML</code>)<br />
-        Interactive historical trend forecasting and predictive analytics dashboard prototype
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mukeshnaga2008/Data-Cleaning-Reporting-Automation">
-        <img src="assets/thumbnails/auto-data-cleaning-reporting-automation.svg" alt="Data-Cleaning-Reporting-Automation" width="100%" />
-      </a>
-      <p align="left">
-        <strong><a href="https://github.com/mukeshnaga2008/Data-Cleaning-Reporting-Automation">Data-Cleaning-Reporting-Automation</a></strong> (<code>HTML</code>)<br />
-        Interactive HTML/JS data cleaning, validation, and automated reporting workflow demonstration
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mukeshnaga2008/bionode26-countdown">
-        <img src="assets/thumbnails/auto-bionode26-countdown.svg" alt="bionode26-countdown" width="100%" />
-      </a>
-      <p align="left">
-        <strong><a href="https://github.com/mukeshnaga2008/bionode26-countdown">bionode26-countdown</a></strong> (<code>CSS</code>)<br />
-        BIONODE '26 — National Level Hackathon Cinematic Countdown Timer
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
       <a href="https://github.com/mukeshnaga2008/stressmatch-bio-2.0">
         <img src="assets/thumbnails/auto-stressmatch-bio-2-0.svg" alt="stressmatch-bio-2.0" width="100%" />
       </a>
       <p align="left">
         <strong><a href="https://github.com/mukeshnaga2008/stressmatch-bio-2.0">stressmatch-bio-2.0</a></strong> (<code>TypeScript</code>)<br />
         Soil-to-profit intelligence and microbial-resilience decision-support platform for stressed soils
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/shell2clear">
+        <img src="assets/thumbnails/auto-shell2clear.svg" alt="shell2clear" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/shell2clear">shell2clear</a></strong> (<code>TypeScript</code>)<br />
+        Industrial biotechnology command center for chitin recovery and textile wastewater remediation
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/shell-to-solution-biorefinery">
+        <img src="assets/thumbnails/auto-shell-to-solution-biorefinery.svg" alt="shell-to-solution-biorefinery" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/shell-to-solution-biorefinery">shell-to-solution-biorefinery</a></strong> (<code>JavaScript</code>)<br />
+        Interactive 3D Three.js digital twin for a circular crustacean-shell-to-chitosan biorefinery
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/nadiguard">
+        <img src="assets/thumbnails/auto-nadiguard.svg" alt="nadiguard" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/nadiguard">nadiguard</a></strong> (<code>TypeScript</code>)<br />
+        Offline-first maternal postpartum haemorrhage (PPH) early-warning and clinical decision-support PWA
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/fermentguard">
+        <img src="assets/thumbnails/auto-fermentguard.svg" alt="fermentguard" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/fermentguard">fermentguard</a></strong> (<code>TypeScript</code>)<br />
+        AI-driven biotechnology intelligence platform for ethanol-tolerant Saccharomyces cerevisiae target discovery
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/cinematic-movie-studio">
+        <img src="assets/thumbnails/auto-cinematic-movie-studio.svg" alt="cinematic-movie-studio" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/cinematic-movie-studio">cinematic-movie-studio</a></strong> (<code>JavaScript</code>)<br />
+        Browser-based widescreen cinematic promo sequencer and video exporter (React + Vite)
       </p>
     </td>
   </tr>
@@ -376,6 +388,18 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 
 ## Leadership, Academics & Certifications
 
+<div align="center">
+  <img src="assets/banners/leadership-banner.png" alt="Chapter V — Academics, Leadership and Credentials" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/svg/honors-wall.svg" alt="Honors, Institutional Leadership and Verified Credentials Wall" width="100%" />
+</div>
+
+<br />
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -406,6 +430,10 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 ## Developer Intelligence Command Centre
 
 <div align="center">
+
+<img src="assets/banners/telemetry-banner.png" alt="Chapter VI — Developer Intelligence Command Centre" width="100%" />
+
+<br /><br />
 
 <!-- Self-Hosted Live GitHub Actions Telemetry Snapshot (Zero Rate Limits, Verified REST API Data) -->
 <img src="assets/svg/github-telemetry.svg" alt="Verified GitHub Telemetry for mukeshnaga2008" width="100%" />

@@ -1,0 +1,88 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="spBg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050708"/>
+      <stop offset="50%" stop-color="#07120E"/>
+      <stop offset="100%" stop-color="#050708"/>
+    </linearGradient>
+    <linearGradient id="barEm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="barCy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="14" fill="url(#spBg)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="13" stroke="#10B981" stroke-opacity="0.28" stroke-width="1"/>
+
+  <text x="36" y="38" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" letter-spacing="3" font-weight="700">DUAL-TRACK CAPABILITY SPECTRUM // 70% SOFTWARE &amp; AI  ×  30% BIOTECHNOLOGY</text>
+  <line x1="36" y1="52" x2="1164" y2="52" stroke="#10B981" stroke-opacity="0.18"/>
+
+  <!-- Left Column: Division A (70%) -->
+  <text x="36" y="80" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="700">DIVISION A — AI &amp; SOFTWARE (70%)</text>
+
+  <text x="36" y="110" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">TypeScript / React 19 / Next.js 16</text>
+  <text x="556" y="110" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">DEMONSTRATED</text>
+  <rect x="36" y="118" width="520" height="7" rx="3.5" fill="#0F172A"/>
+  <rect x="36" y="118" width="485" height="7" rx="3.5" fill="url(#barEm)">
+    <animate attributeName="width" from="0" to="485" dur="1.2s" fill="freeze"/>
+  </rect>
+
+  <text x="36" y="150" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">Python / Scientific &amp; Backend Systems</text>
+  <text x="556" y="150" text-anchor="end" fill="#67E8F9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">IMPLEMENTED</text>
+  <rect x="36" y="158" width="520" height="7" rx="3.5" fill="#0F172A"/>
+  <rect x="36" y="158" width="415" height="7" rx="3.5" fill="url(#barEm)">
+    <animate attributeName="width" from="0" to="415" dur="1.4s" fill="freeze"/>
+  </rect>
+
+  <text x="36" y="190" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">Three.js / WebGL Digital Twins &amp; EDA</text>
+  <text x="556" y="190" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">DEMONSTRATED</text>
+  <rect x="36" y="198" width="520" height="7" rx="3.5" fill="#0F172A"/>
+  <rect x="36" y="198" width="470" height="7" rx="3.5" fill="url(#barEm)">
+    <animate attributeName="width" from="0" to="470" dur="1.5s" fill="freeze"/>
+  </rect>
+
+  <text x="36" y="230" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">C / Algorithms / XAI &amp; Cloud</text>
+  <text x="556" y="230" text-anchor="end" fill="#FBBF24" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">LEARNING</text>
+  <rect x="36" y="238" width="520" height="7" rx="3.5" fill="#0F172A"/>
+  <rect x="36" y="238" width="320" height="7" rx="3.5" fill="url(#barEm)">
+    <animate attributeName="width" from="0" to="320" dur="1.6s" fill="freeze"/>
+  </rect>
+
+  <!-- Center Divider -->
+  <line x1="600" y1="68" x2="600" y2="254" stroke="#10B981" stroke-opacity="0.22"/>
+
+  <!-- Right Column: Division B (30%) -->
+  <text x="640" y="80" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="700">DIVISION B — COMPUTATIONAL BIOTECH (30%)</text>
+
+  <text x="640" y="110" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">Bioprocess Stoichiometry &amp; 3D Twins</text>
+  <text x="1164" y="110" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">DEMONSTRATED</text>
+  <rect x="640" y="118" width="524" height="7" rx="3.5" fill="#0F172A"/>
+  <rect x="640" y="118" width="468" height="7" rx="3.5" fill="url(#barCy)">
+    <animate attributeName="width" from="0" to="468" dur="1.2s" fill="freeze"/>
+  </rect>
+
+  <text x="640" y="150" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">Transcriptomics (GEO GSE44863) &amp; Audits</text>
+  <text x="1164" y="150" text-anchor="end" fill="#67E8F9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">IMPLEMENTED</text>
+  <rect x="640" y="158" width="524" height="7" rx="3.5" fill="#0F172A"/>
+  <rect x="640" y="158" width="410" height="7" rx="3.5" fill="url(#barCy)">
+    <animate attributeName="width" from="0" to="410" dur="1.4s" fill="freeze"/>
+  </rect>
+
+  <text x="640" y="190" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">Wet-Lab Molecular &amp; Microbial Biology</text>
+  <text x="1164" y="190" text-anchor="end" fill="#67E8F9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">IMPLEMENTED</text>
+  <rect x="640" y="198" width="524" height="7" rx="3.5" fill="#0F172A"/>
+  <rect x="640" y="198" width="430" height="7" rx="3.5" fill="url(#barCy)">
+    <animate attributeName="width" from="0" to="430" dur="1.5s" fill="freeze"/>
+  </rect>
+
+  <text x="640" y="230" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">AMR Knowledge Graphs &amp; QSAR Drug Discovery</text>
+  <text x="1164" y="230" text-anchor="end" fill="#FBBF24" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">RESEARCH</text>
+  <rect x="640" y="238" width="524" height="7" rx="3.5" fill="#0F172A"/>
+  <rect x="640" y="238" width="330" height="7" rx="3.5" fill="url(#barCy)">
+    <animate attributeName="width" from="0" to="330" dur="1.6s" fill="freeze"/>
+  </rect>
+</svg>
