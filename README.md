@@ -243,12 +243,12 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mukeshnaga2008/stressmatch-bio-2.0">
-        <img src="assets/thumbnails/auto-stressmatch-bio-2-0.svg" alt="stressmatch-bio-2.0" width="100%" />
+      <a href="https://github.com/mukeshnaga2008/bionode26">
+        <img src="assets/thumbnails/auto-bionode26.svg" alt="bionode26" width="100%" />
       </a>
       <p align="left">
-        <strong><a href="https://github.com/mukeshnaga2008/stressmatch-bio-2.0">stressmatch-bio-2.0</a></strong> (<code>TypeScript</code>)<br />
-        Soil-to-profit intelligence and microbial-resilience decision-support platform for stressed soils
+        <strong><a href="https://github.com/mukeshnaga2008/bionode26">bionode26</a></strong> (<code>TypeScript</code>)<br />
+        BIONODE '26 hackathon management, evaluation, and live stage display platform (Next.js + SQLite)
       </p>
     </td>
     <td width="50%" align="center" valign="top">
@@ -263,15 +263,6 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mukeshnaga2008/shell-to-solution-biorefinery">
-        <img src="assets/thumbnails/auto-shell-to-solution-biorefinery.svg" alt="shell-to-solution-biorefinery" width="100%" />
-      </a>
-      <p align="left">
-        <strong><a href="https://github.com/mukeshnaga2008/shell-to-solution-biorefinery">shell-to-solution-biorefinery</a></strong> (<code>JavaScript</code>)<br />
-        Interactive 3D Three.js digital twin for a circular crustacean-shell-to-chitosan biorefinery
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
       <a href="https://github.com/mukeshnaga2008/nadiguard">
         <img src="assets/thumbnails/auto-nadiguard.svg" alt="nadiguard" width="100%" />
       </a>
@@ -280,8 +271,6 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
         Offline-first maternal postpartum haemorrhage (PPH) early-warning and clinical decision-support PWA
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/mukeshnaga2008/fermentguard">
         <img src="assets/thumbnails/auto-fermentguard.svg" alt="fermentguard" width="100%" />
@@ -291,13 +280,24 @@ Biological Question ─▶ Curated Dataset / Literature ─▶ Deterministic Equ
         AI-driven biotechnology intelligence platform for ethanol-tolerant Saccharomyces cerevisiae target discovery
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/mukeshnaga2008/cinematic-movie-studio">
-        <img src="assets/thumbnails/auto-cinematic-movie-studio.svg" alt="cinematic-movie-studio" width="100%" />
+      <a href="https://github.com/mukeshnaga2008/stressmatch-bio-2.0">
+        <img src="assets/thumbnails/auto-stressmatch-bio-2-0.svg" alt="stressmatch-bio-2.0" width="100%" />
       </a>
       <p align="left">
-        <strong><a href="https://github.com/mukeshnaga2008/cinematic-movie-studio">cinematic-movie-studio</a></strong> (<code>JavaScript</code>)<br />
-        Browser-based widescreen cinematic promo sequencer and video exporter (React + Vite)
+        <strong><a href="https://github.com/mukeshnaga2008/stressmatch-bio-2.0">stressmatch-bio-2.0</a></strong> (<code>TypeScript</code>)<br />
+        Soil-to-profit intelligence and microbial-resilience decision-support platform for stressed soils
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/mukeshnaga2008/shell-to-solution-biorefinery">
+        <img src="assets/thumbnails/auto-shell-to-solution-biorefinery.svg" alt="shell-to-solution-biorefinery" width="100%" />
+      </a>
+      <p align="left">
+        <strong><a href="https://github.com/mukeshnaga2008/shell-to-solution-biorefinery">shell-to-solution-biorefinery</a></strong> (<code>JavaScript</code>)<br />
+        Interactive 3D Three.js digital twin for a circular crustacean-shell-to-chitosan biorefinery
       </p>
     </td>
   </tr>
