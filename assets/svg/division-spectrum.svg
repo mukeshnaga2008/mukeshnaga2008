@@ -46,7 +46,7 @@
   </rect>
 
   <text x="36" y="230" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">C / Algorithms / XAI &amp; Cloud</text>
-  <text x="556" y="230" text-anchor="end" fill="#FBBF24" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">LEARNING</text>
+  <text x="556" y="230" text-anchor="end" fill="#67E8F9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">LEARNING</text>
   <rect x="36" y="238" width="520" height="7" rx="3.5" fill="#0F172A"/>
   <rect x="36" y="238" width="320" height="7" rx="3.5" fill="url(#barEm)">
     <animate attributeName="width" from="0" to="320" dur="1.6s" fill="freeze"/>
@@ -80,7 +80,7 @@
   </rect>
 
   <text x="640" y="230" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">AMR Knowledge Graphs &amp; QSAR Drug Discovery</text>
-  <text x="1164" y="230" text-anchor="end" fill="#FBBF24" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">RESEARCH</text>
+  <text x="1164" y="230" text-anchor="end" fill="#67E8F9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11">RESEARCH</text>
   <rect x="640" y="238" width="524" height="7" rx="3.5" fill="#0F172A"/>
   <rect x="640" y="238" width="330" height="7" rx="3.5" fill="url(#barCy)">
     <animate attributeName="width" from="0" to="330" dur="1.6s" fill="freeze"/>
